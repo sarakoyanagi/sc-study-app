@@ -1,0 +1,13 @@
+{
+  "crypto_pki": "暗号・PKI",
+  "auth_access": "認証・アクセス制御",
+  "network_sec": "ネットワークセキュリティ",
+  "web_sec": "Webセキュリティ",
+  "malware_attack": "マルウェア・攻撃手法",
+  "sec_ops": "セキュリティ運用・監視",
+  "risk_mgmt": "リスクマネジメント",
+  "legal_audit": "法制度・標準・監査",
+  "sys_dev_arch": "システム開発・アーキテクチャ",
+  "management": "マネジメント系(プロジェクト・サービス)",
+  "strategy": "ストラテジ系(経営・法務・会計)"
+}

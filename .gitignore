@@ -1,0 +1,11 @@
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+pdfs/
+output/
+scripts_tmp/
+scripts_tmp_check.py
+tmp_dir_test/
+tmp_render/
+tmp_test.py
